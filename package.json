@@ -5,10 +5,9 @@
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "main": "./node_modules/.bin/tsdown",
+  "bin": "./node_modules/.bin/tsdown",
+  "scripts": { "build": "" },
   "dependencies": {
     "tsdown": "^0.22.14"
   }
